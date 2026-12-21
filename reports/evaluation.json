@@ -11,17 +11,17 @@
       "overall": {
         "n_rows": 270144,
         "seasonal_naive_mae": 1.2159,
-        "lightgbm_mae": 1.0662
+        "lightgbm_mae": 1.0656
       },
       "rain_hours": {
         "n_rows": 11256,
         "seasonal_naive_mae": 0.7337,
-        "lightgbm_mae": 0.628
+        "lightgbm_mae": 0.6293
       },
       "dry_hours": {
         "n_rows": 258888,
         "seasonal_naive_mae": 1.2369,
-        "lightgbm_mae": 1.0852
+        "lightgbm_mae": 1.0846
       },
       "weekday": {
         "n_rows": 192960,
@@ -31,41 +31,41 @@
       "weekend": {
         "n_rows": 77184,
         "seasonal_naive_mae": 1.2582,
-        "lightgbm_mae": 1.0919
+        "lightgbm_mae": 1.0898
       },
       "bank_holiday": {
         "n_rows": 19296,
         "seasonal_naive_mae": 1.5086,
-        "lightgbm_mae": 1.2792
+        "lightgbm_mae": 1.2796
       },
       "morning_peak_7_9": {
         "n_rows": 33768,
         "seasonal_naive_mae": 1.5713,
-        "lightgbm_mae": 1.3654
+        "lightgbm_mae": 1.3709
       },
       "evening_peak_17_19": {
         "n_rows": 33768,
         "seasonal_naive_mae": 2.1324,
-        "lightgbm_mae": 1.8185
+        "lightgbm_mae": 1.815
       },
       "overnight_0_5": {
         "n_rows": 67536,
         "seasonal_naive_mae": 0.2484,
-        "lightgbm_mae": 0.2446
+        "lightgbm_mae": 0.244
       }
     },
     "feature_importance": {
-      "station_id": 6843,
-      "profile_avg_departures": 5480,
-      "lag_168h_departures": 3070,
-      "temperature_2m": 2655,
-      "wind_speed_10m": 2349,
-      "relative_humidity_2m": 2033,
-      "hour_of_day": 887,
-      "day_of_week": 742,
-      "is_bank_holiday": 357,
-      "precipitation": 255,
-      "is_weekend": 129,
+      "station_id": 6913,
+      "profile_avg_departures": 5455,
+      "lag_168h_departures": 3090,
+      "temperature_2m": 2591,
+      "wind_speed_10m": 2387,
+      "relative_humidity_2m": 1972,
+      "hour_of_day": 874,
+      "day_of_week": 748,
+      "is_bank_holiday": 380,
+      "precipitation": 273,
+      "is_weekend": 117,
       "rain": 0
     }
   },
@@ -81,61 +81,61 @@
       "overall": {
         "n_rows": 270144,
         "seasonal_naive_mae": 1.1967,
-        "lightgbm_mae": 1.042
+        "lightgbm_mae": 1.0468
       },
       "rain_hours": {
         "n_rows": 11256,
         "seasonal_naive_mae": 0.7119,
-        "lightgbm_mae": 0.6075
+        "lightgbm_mae": 0.6073
       },
       "dry_hours": {
         "n_rows": 258888,
         "seasonal_naive_mae": 1.2178,
-        "lightgbm_mae": 1.0609
+        "lightgbm_mae": 1.0659
       },
       "weekday": {
         "n_rows": 192960,
         "seasonal_naive_mae": 1.1733,
-        "lightgbm_mae": 1.029
+        "lightgbm_mae": 1.0328
       },
       "weekend": {
         "n_rows": 77184,
         "seasonal_naive_mae": 1.2552,
-        "lightgbm_mae": 1.0745
+        "lightgbm_mae": 1.0817
       },
       "bank_holiday": {
         "n_rows": 19296,
         "seasonal_naive_mae": 1.4899,
-        "lightgbm_mae": 1.2315
+        "lightgbm_mae": 1.2515
       },
       "morning_peak_7_9": {
         "n_rows": 33768,
         "seasonal_naive_mae": 1.4388,
-        "lightgbm_mae": 1.234
+        "lightgbm_mae": 1.2436
       },
       "evening_peak_17_19": {
         "n_rows": 33768,
         "seasonal_naive_mae": 2.137,
-        "lightgbm_mae": 1.813
+        "lightgbm_mae": 1.83
       },
       "overnight_0_5": {
         "n_rows": 67536,
         "seasonal_naive_mae": 0.2673,
-        "lightgbm_mae": 0.261
+        "lightgbm_mae": 0.2631
       }
     },
     "feature_importance": {
-      "station_id": 6984,
-      "profile_avg_arrivals": 5573,
-      "lag_168h_arrivals": 2734,
-      "temperature_2m": 2643,
-      "wind_speed_10m": 2315,
-      "relative_humidity_2m": 2102,
-      "hour_of_day": 899,
-      "day_of_week": 784,
-      "is_bank_holiday": 371,
+      "station_id": 6944,
+      "profile_avg_arrivals": 5497,
+      "lag_168h_arrivals": 2769,
+      "temperature_2m": 2731,
+      "wind_speed_10m": 2296,
+      "relative_humidity_2m": 2043,
+      "hour_of_day": 908,
+      "day_of_week": 824,
+      "is_bank_holiday": 383,
       "precipitation": 271,
-      "is_weekend": 124,
+      "is_weekend": 134,
       "rain": 0
     }
   }
